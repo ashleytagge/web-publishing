@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class Planning · BYU Student Portal Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p class="eyebrow">BYU student portal · sample page</p>
+    <h1>Class planning</h1>
+    <p>Review your sample requirements and explore possible classes for Fall 2026.</p>
+    <nav aria-label="Page navigation">
+      <ul class="nav-list">
+        <li><a href="#main">Term plan</a></li>
+        <li><a href="#course-options">Course options</a></li>
+        <li><a href="#student-info">Student info</a></li>
+        <li><a href="../../index.html">Course hub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="term-heading">
+      <h2 id="term-heading">Fall 2026 term plan</h2>
+      <p class="demo-note">All student, progress, and course details on this page are fictional examples, not official advising information.</p>
+
+      <section class="requirement-group" aria-labelledby="core-heading">
+        <h3 id="core-heading">University Core</h3>
+        <p>Arts, Letters, and Sciences: 6 of 7 example requirements complete.</p>
+
+        <div class="requirement-columns">
+          <section aria-labelledby="individual-heading">
+            <h4 id="individual-heading">Individual and Society</h4>
+            <ul class="requirement-list">
+              <li><span>American Heritage</span><strong>Needed</strong></li>
+              <li><span>Global and Cultural Awareness</span><strong>In progress</strong></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="skills-heading">
+            <h4 id="skills-heading">Skills</h4>
+            <ul class="requirement-list">
+              <li><span>First-Year Writing</span><strong>Complete</strong></li>
+              <li><span>Advanced Written and Oral Communication</span><strong>Needed</strong></li>
+              <li><span>Quantitative Reasoning</span><strong>Needed</strong></li>
+              <li><span>Languages of Learning</span><strong>Needed</strong></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="arts-heading">
+            <h4 id="arts-heading">Arts, Letters, and Sciences</h4>
+            <ul class="requirement-list">
+              <li><span>Civilization 1</span><strong>Complete</strong></li>
+              <li><span>Civilization 2</span><strong>Complete</strong></li>
+              <li><span>Arts</span><strong>Complete</strong></li>
+              <li><span>Letters</span><strong>Complete</strong></li>
+              <li><span>Biological Science</span><strong>Complete</strong></li>
+              <li><span>Physical Science</span><strong>Complete</strong></li>
+              <li><span>Social Science</span><strong>Needed</strong></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <div class="requirement-columns">
+        <section class="requirement-group" aria-labelledby="religion-heading">
+          <h3 id="religion-heading">Religion requirements</h3>
+          <ul class="requirement-list">
+            <li><span>Religion course</span><strong>Needed</strong></li>
+            <li><span>Religion elective</span><strong>Planned</strong></li>
+          </ul>
+        </section>
+
+        <section class="requirement-group" aria-labelledby="major-heading">
+          <h3 id="major-heading">Major requirements</h3>
+          <ul class="requirement-list">
+            <li><span>Major foundation course</span><strong>Needed</strong></li>
+            <li><span>Major elective</span><strong>Planned</strong></li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="requirement-group" aria-labelledby="foundations-heading">
+        <h3 id="foundations-heading">BYU Foundations for Student Success</h3>
+        <ul class="requirement-list">
+          <li><span>First-semester foundations course</span><strong>Needed</strong></li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="course-section" id="course-options" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Course options</h2>
+      <p>Example choices to discuss with an academic advisor.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="course-table-caption">
+        <table>
+          <caption id="course-table-caption">Sample Fall 2026 course options</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Title</th>
+              <th scope="col">Requirement</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Meeting time</th>
+              <th scope="col">Seats</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">SAMPLE 101</th>
+              <td>American Communities</td>
+              <td>American Heritage</td>
+              <td>3</td>
+              <td>Mon / Wed, 9:00–9:50 a.m.</td>
+              <td>12 open</td>
+            </tr>
+            <tr>
+              <th scope="row">SAMPLE 115</th>
+              <td>Stories and Meaning</td>
+              <td>Letters</td>
+              <td>3</td>
+              <td>Tue / Thu, 10:00–11:15 a.m.</td>
+              <td>8 open</td>
+            </tr>
+            <tr>
+              <th scope="row">SAMPLE 130</th>
+              <td>Everyday Data</td>
+              <td>Quantitative Reasoning</td>
+              <td>3</td>
+              <td>Mon / Wed / Fri, 11:00–11:50 a.m.</td>
+              <td>5 open</td>
+            </tr>
+            <tr>
+              <th scope="row">SAMPLE 210</th>
+              <td>People and Places</td>
+              <td>Social Science</td>
+              <td>3</td>
+              <td>Tue / Thu, 1:00–2:15 p.m.</td>
+              <td>14 open</td>
+            </tr>
+            <tr>
+              <th scope="row">SAMPLE 220</th>
+              <td>Foundations of the Major</td>
+              <td>Major requirement</td>
+              <td>3</td>
+              <td>Mon / Wed, 2:00–3:15 p.m.</td>
+              <td>6 open</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <aside id="student-info" aria-labelledby="student-heading">
+    <h2 id="student-heading">Student information</h2>
+    <p class="demo-note">Fictional demo profile</p>
+    <dl class="student-details">
+      <dt>Name</dt>
+      <dd>Sample Student</dd>
+      <dt>Year</dt>
+      <dd>First year</dd>
+      <dt>GPA</dt>
+      <dd>3.40</dd>
+      <dt>Student ID</dt>
+      <dd>000000000</dd>
+      <dt>Major</dt>
+      <dd>Exploratory studies</dd>
+      <dt>Minor</dt>
+      <dd>Undeclared</dd>
+    </dl>
+  </aside>
+
+  <footer>
+    <p>Planning example only. Check official requirements and registration details with BYU and an academic advisor.</p>
+  </footer>
+</body>
+</html>
