@@ -5,7 +5,6 @@
 :root {
   --cream: #fff9ec;
   --honey: #ffd966;
-  --honey-hover: #f2c94c;
   --peach-hover: #e3b99e;
   --deep-honey: #8a6500;
   --divider: #c5a85a;
@@ -94,15 +93,6 @@ a:hover {
   height: auto;
   margin-top: 0;
   border-radius: 0;
-}
-
-.eyebrow {
-  margin: 0 0 0.5rem;
-  color: var(--charcoal);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .nav-list {
@@ -328,7 +318,7 @@ main {
   border: 0.0625rem solid var(--honey);
 }
 
-.whats-new > p:not(.eyebrow) {
+.whats-new > p {
   margin: 0 0 0.75rem;
 }
 

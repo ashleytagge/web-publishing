@@ -3,14 +3,21 @@
 ## Intent
 The collection for this prototype is farmers market vendors. I want this prototype to extend the theme and content that I created in Spark 07. The first time visitor for my site is someone who is curious about attending the farmers market and wants to see which vendors will be there this upcoming week. I would like the featured item to be a vendor of the week. its a good place to start because it encoruages discovering the other vendors on the site. The quick information in the returning-visitor sidebar should be deals and discounts for the week. Or, a what's new this week section could be fun.
 
+Prediction: Similar to spark 07 I predict that it will use grid-layout-area to designate the layout and assign elemnts, and use repeat() to add cards in the space that is available in each row or column. This site is different from the last because I used more styling inside the cards. I added images beside the titles and a large image at the top of the site. I predict that this will be handled using flexbox so that those elements are grouped and aligned properly.
+
+What actually happened: What I predicted about grid and repeat was right, but I thought flexbox would place the images beside the titles and that was wrong. The cards use grid areas for that and flexbox is just used for the navigatio instead of in both places.
+
 ## AI use
-I used copilot to make a plan for completing this prototype and then organzing the steps. I asked it to ask me questions and make decisions. I had it review my preview spark 07 assignemnt for reference which was helpful becuase this prototype is a larger scale extension of that assignment.
+I used copilot to make a plan for completing this prototype and then organzing the steps. I asked it to ask me questions and make decisions. I had it review my preview spark 07 assignemnt for reference which was helpful becuase this prototype is a larger scale extension of that assignment. I asked it to find public domain images to use on the site.
 
 ## Accepted / changed / rejected
-I accepted the plan it created and then gave it all of the information it needed to do each step. I provided accurate content, and collaborated with copilot to come up with a new grid format. I new I wanted to switch it up so I asked it for suggested, reviewed them, and chose my new grid layout.
+I accepted the plan it created and then gave it all of the information it needed to do each step. I provided accurate content, and collaborated with copilot to come up with a new grid format. I new I wanted to switch it up so I asked it for suggested, reviewed them, and chose my new grid layout. I reject pretty much every color suggestion and ended up providing my own hex values lol. I accepted the images it found to use for the site, and changed one of them myself. Originally it didn't add the image attriubtions, so I changed the footer to include those.
 
 ## Dig deeper
-One thing I looked up (MDN link) and what I learned.
+One thing I looked up (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column) was how my vendor of the week card spans two columns instead of just one. This uses grid-column: 1 / -1, so I looked up what that meant. I learned that this line of code is telling the grid where to start and end. So the 1 says start at the first vertical grid line, and the -1 says end at the last vertical grid line. The -1 is special because it means 'count from the end', its not just subtracting something. With this notation it doesn't matter if there are 2, 3, or 4 columns, the card would stretch to the end of the row no matter.
 
 ## Open questions
-What I still don't fully understand.
+I think it could be interesting to be able to pin or unpin the vendor of the week. In that case where the card would be moving and adjusting to a typical vendor card size, how would that affect the postion of the cards?
+
+## Next step: what I tried
+The ideas was to create a vendor of the week tile that stands out at the top of the vendor grid. To do this, at first I actually pulled it out of the vendor grid and pinned it under the aside section to draw attention to it, but that didn't work because I needed it to be apart of the vendor cards. So, I moved it back and brought it to the top of the grid so it was the first card. I changed colors and titles but none of those things really made it stand out like I wanted. Then I decide to make the width of this card take up two columns instead of just one so that its size would draw attention. I think that turned out pretty well. I ended up looking through the "stuck? look into..." tab on the class site because I wasn't sure which direction to take, so that's how I landed on using grid-column and -1. In the future, something I could try is pulling it out and making it's own section above the larger vendor grid. I don't love that idea because I think it's benefitial to keep the vendors together, however, if I really wanted to lean into styling it even as the vendor of the week, the seperation could help me style and space it independent of anything else. So maybe in the future I would try that to see if I liked that.
