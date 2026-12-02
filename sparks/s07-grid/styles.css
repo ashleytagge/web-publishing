@@ -1,0 +1,202 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color: #203328;
+  background-color: #f3eddd;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main aside"
+    "footer footer";
+  grid-template-columns: minmax(0, 2fr) minmax(12rem, 1fr);
+  gap: 1rem;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-header {
+  grid-area: header;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding: 1.25rem;
+  color: #fff9e9;
+  background-color: #173d30;
+  border-bottom: 0.375rem solid #e6a644;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 5vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #f4c66e;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  color: #fff9e9;
+  text-underline-offset: 0.2em;
+  border: 0.0625rem solid #a9c2a8;
+}
+
+a:focus-visible {
+  outline: 0.2rem solid #a33e25;
+  outline-offset: 0.2rem;
+}
+
+.nav-list a:focus-visible {
+  outline-color: #f4c66e;
+}
+
+main {
+  grid-area: main;
+  min-width: 0;
+}
+
+.intro,
+.vendors,
+.market-facts {
+  padding: 1.25rem;
+  background-color: #fffaf0;
+  border: 0.125rem solid #c9b991;
+}
+
+.intro {
+  margin-bottom: 1rem;
+  border-left: 0.5rem solid #a33e25;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  color: #173d30;
+}
+
+.intro p {
+  margin: 0;
+}
+
+.vendors {
+  color: #fff9e9;
+  background-color: #173d30;
+  border-color: #173d30;
+}
+
+.vendors h2 {
+  color: #f4c66e;
+}
+
+.vendor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.vendor-card {
+  min-width: 0;
+  padding: 1rem;
+  color: #203328;
+  background-color: #fffaf0;
+  border: 0.125rem solid #dfcfad;
+  border-left: 0.375rem solid #a33e25;
+}
+
+.vendor-card h3 {
+  margin: 0 0 0.5rem;
+  color: #173d30;
+  overflow-wrap: anywhere;
+}
+
+.vendor-card p:last-child {
+  margin: 0;
+}
+
+.category {
+  margin: 0 0 0.5rem;
+  color: #78402c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.market-facts {
+  grid-area: aside;
+  align-self: start;
+  border-top: 0.375rem solid #e6a644;
+}
+
+.market-facts dl {
+  margin: 0;
+}
+
+.market-facts dt {
+  margin-top: 0.75rem;
+  color: #173d30;
+  font-weight: 700;
+}
+
+.market-facts dt:first-child {
+  margin-top: 0;
+}
+
+.market-facts dd {
+  margin: 0.15rem 0 0;
+}
+
+.market-facts address {
+  font-style: normal;
+}
+
+.source {
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 0.0625rem solid #c9b991;
+}
+
+.source a {
+  color: #6d2d1d;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+footer {
+  grid-area: footer;
+  padding: 1rem;
+  color: #fff9e9;
+  background-color: #173d30;
+  border-top: 0.25rem solid #e6a644;
+}
+
+footer p {
+  margin: 0;
+}
