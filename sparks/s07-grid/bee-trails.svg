@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760">
+  <g fill="none" stroke="#ffd966" stroke-linecap="round" stroke-width="3" stroke-dasharray="3 15" opacity=".8">
+    <path d="M-40 185c90-95 205-70 245 10s-55 145 10 215 160 55 215-25 5-140 90-155 150 65 205-5"/>
+    <path d="M-30 565c90-80 185-30 215-105s-25-165 60-195 150 35 150 110-60 125-15 195 140 85 210 5 100-160 200-130"/>
+  </g>
+  <g stroke="#393630" stroke-width="2">
+    <g transform="translate(145 105) rotate(-18)">
+      <ellipse cx="-8" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="7" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="0" cy="0" rx="17" ry="10" fill="#ffd966"/>
+      <path d="M-5-9v18M5-10v20" fill="none"/>
+      <circle cx="17" cy="-1" r="2" fill="#393630"/>
+    </g>
+    <g transform="translate(500 395) rotate(22)">
+      <ellipse cx="-8" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="7" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="0" cy="0" rx="17" ry="10" fill="#ffd966"/>
+      <path d="M-5-9v18M5-10v20" fill="none"/>
+      <circle cx="17" cy="-1" r="2" fill="#393630"/>
+    </g>
+    <g transform="translate(230 650) rotate(-12)">
+      <ellipse cx="-8" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="7" cy="-9" rx="8" ry="5" fill="#e9e1f4"/>
+      <ellipse cx="0" cy="0" rx="17" ry="10" fill="#ffd966"/>
+      <path d="M-5-9v18M5-10v20" fill="none"/>
+      <circle cx="17" cy="-1" r="2" fill="#393630"/>
+    </g>
+  </g>
+</svg>
