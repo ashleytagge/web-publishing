@@ -3,11 +3,11 @@
 }
 
 :root {
-  --page: #fff9ec;
-  --surface: #fff6d6;
-  --accent: #f8ddc7;
-  --line: #c5a85a;
-  --text: #393630;
+  --page: #ffffff;
+  --surface: #edf4fa;
+  --accent: #002e5d;
+  --line: #9ab0c5;
+  --text: #202a35;
 
   color: var(--text);
   background-color: var(--page);
@@ -94,6 +94,7 @@ header > p:not(.eyebrow) {
   padding: 0.5rem 0.75rem;
   background-color: var(--accent);
   border-radius: 1rem;
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -189,6 +190,7 @@ td {
 
 thead th {
   background-color: var(--accent);
+  color: #ffffff;
 }
 
 aside {
