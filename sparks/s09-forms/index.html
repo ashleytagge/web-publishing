@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tagge Family Christmas Party RSVP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the RSVP form</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="site-name">Tagge family gathering</p>
+      <nav aria-label="Page navigation">
+        <a href="../../index.html">Course hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="event-intro" aria-labelledby="page-title">
+      <p class="eyebrow">You are invited</p>
+      <h1 id="page-title">Tagge Family Christmas Party</h1>
+      <p class="intro-copy">Let us know if your family can join us. Please read the food and game details before sending your RSVP.</p>
+
+      <dl class="event-details">
+        <div>
+          <dt>When</dt>
+          <dd><time datetime="2026-12-13">Sunday, December 13</time></dd>
+        </div>
+        <div>
+          <dt>Food assignment</dt>
+          <dd>Bring a dessert to share.</dd>
+        </div>
+        <div>
+          <dt>Game contribution</dt>
+          <dd>Bring $5 per family member for Left-Right-Center.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="form-section" aria-labelledby="rsvp-heading">
+      <h2 id="rsvp-heading">RSVP</h2>
+      <p>Fields marked required must be completed.</p>
+
+      <form action="thanks.html" method="get">
+        <div class="field">
+          <label for="name">Your name <span>(required)</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address <span>(required)</span></label>
+          <input class="email-input" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-hint" required>
+          <p class="field-hint" id="email-hint">
+            <span class="hint-default">Use an address like name@example.com.</span>
+            <span class="hint-error">Check this: enter an email address like name@example.com.</span>
+          </p>
+        </div>
+
+        <fieldset>
+          <legend>Can your family attend? <span>(required)</span></legend>
+          <div class="choice-list">
+            <label class="choice" for="attend-yes">
+              <input id="attend-yes" name="attendance" type="radio" value="yes" required>
+              Yes, we can make it
+            </label>
+            <label class="choice" for="attend-no">
+              <input id="attend-no" name="attendance" type="radio" value="no">
+              No, we cannot make it
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="family-count">How many family members will attend? <span>(required; enter 0 if you cannot make it)</span></label>
+          <input id="family-count" name="family-count" type="number" min="0" step="1" required>
+        </div>
+
+        <fieldset>
+          <legend>Which desserts could your family bring?</legend>
+          <p class="fieldset-hint">Select any that work for your family.</p>
+          <div class="choice-list">
+            <label class="choice" for="dessert-cookies">
+              <input id="dessert-cookies" name="dessert" type="checkbox" value="cookies">
+              Cookies or brownies
+            </label>
+            <label class="choice" for="dessert-pie">
+              <input id="dessert-pie" name="dessert" type="checkbox" value="pie">
+              Pie
+            </label>
+            <label class="choice" for="dessert-cake">
+              <input id="dessert-cake" name="dessert" type="checkbox" value="cake">
+              Cake
+            </label>
+            <label class="choice" for="dessert-fruit">
+              <input id="dessert-fruit" name="dessert" type="checkbox" value="fruit">
+              Fruit
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit">Send RSVP</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Family event details are for invited guests.</p>
+  </footer>
+</body>
+</html>
