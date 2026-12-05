@@ -3,13 +3,11 @@
 }
 
 :root {
-  --page: #f3f7f4;
+  --page: #f5f5f5;
   --surface: #ffffff;
-  --pine: #174f3b;
-  --berry: #842b3b;
-  --ink: #1e2b24;
-  --line: #9fb3a7;
-  --focus: #1e2b24;
+  --ink: #111111;
+  --line: #b8b8b8;
+  --focus: #111111;
 
   color: var(--ink);
   background-color: var(--page);
@@ -23,7 +21,7 @@ body {
 }
 
 a {
-  color: var(--pine);
+  color: var(--ink);
   text-underline-offset: 0.2em;
 }
 
@@ -35,7 +33,7 @@ button:focus-visible {
 }
 
 .site-header a:focus-visible {
-  outline-color: var(--surface);
+  outline-color: var(--focus);
 }
 
 .skip-link {
@@ -53,8 +51,9 @@ button:focus-visible {
 }
 
 .site-header {
-  color: var(--surface);
-  background-color: var(--pine);
+  color: var(--ink);
+  background-color: var(--surface);
+  border-bottom: 0.0625rem solid var(--line);
 }
 
 .header-inner {
@@ -70,24 +69,26 @@ button:focus-visible {
 
 .site-name {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
   font-size: 1.15rem;
   font-weight: 700;
 }
 
 .site-header a {
-  color: var(--surface);
+  color: var(--ink);
 }
 
 main {
-  width: min(100% - 2rem, 48rem);
-  margin: 0 auto;
-  padding: 2rem 0 3rem;
+  width: min(100% - 2rem, 42rem);
+  margin: clamp(1.5rem, 5vw, 4rem) auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 0.0625rem solid var(--line);
+  border-radius: 0.25rem;
+  background-color: var(--surface);
 }
 
 .eyebrow {
   margin: 0 0 0.5rem;
-  color: var(--berry);
+  color: var(--ink);
   font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -95,7 +96,6 @@ main {
 
 h1,
 h2 {
-  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.2;
 }
 
@@ -125,7 +125,7 @@ h2 {
 }
 
 .event-details dt {
-  color: var(--pine);
+  color: var(--ink);
   font-weight: 700;
 }
 
@@ -161,8 +161,7 @@ label span {
 }
 
 input[type="text"],
-input[type="email"],
-input[type="number"] {
+input[type="email"] {
   width: 100%;
   min-height: 2.75rem;
   padding: 0.55rem 0.7rem;
@@ -174,8 +173,8 @@ input[type="number"] {
 }
 
 input:user-invalid {
-  border-color: var(--berry);
-  background-color: #fff1f2;
+  border: 0.125rem solid var(--ink);
+  background-color: var(--surface);
 }
 
 .field-hint,
@@ -186,7 +185,7 @@ input:user-invalid {
 
 .hint-error {
   display: none;
-  color: var(--berry);
+  color: var(--ink);
   font-weight: 700;
 }
 
@@ -231,7 +230,7 @@ legend {
   width: 1.15rem;
   height: 1.15rem;
   margin: 0.2rem 0 0;
-  accent-color: var(--pine);
+  accent-color: var(--ink);
 }
 
 button,
@@ -242,10 +241,10 @@ button,
   align-items: center;
   justify-content: center;
   padding: 0.6rem 1rem;
-  border: 0;
+  border: 0.0625rem solid var(--ink);
   border-radius: 0.25rem;
   color: var(--surface);
-  background-color: var(--berry);
+  background-color: var(--ink);
   font: inherit;
   font-weight: 700;
   text-decoration: none;
@@ -254,7 +253,8 @@ button,
 
 button:hover,
 .back-link:hover {
-  background-color: var(--pine);
+  color: var(--ink);
+  background-color: var(--surface);
 }
 
 .thanks-page h1 {
@@ -274,7 +274,7 @@ button:hover,
 }
 
 .site-footer p {
-  width: min(100% - 2rem, 48rem);
+  width: min(100% - 2rem, 42rem);
   margin: 0 auto;
   padding: 1rem 0;
 }
