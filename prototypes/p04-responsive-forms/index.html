@@ -99,18 +99,11 @@
         <label class="choice" for="why-cancelled"><input type="checkbox" id="why-cancelled" name="reason" value="cancelled"> It got cancelled way too soon</label>
         <label class="choice" for="why-other"><input type="checkbox" id="why-other" name="reason" value="other"> Other</label>
         <div class="other-text">
-          <label for="why-other-text">Tell us your reason</label>
-          <input type="text" id="why-other-text" name="reason-other"
-                 autocapitalize="sentences" enterkeyhint="done">
+          <label for="why-other-text">Tell us your reason (optional)</label>
+          <textarea id="why-other-text" name="reason-other" rows="3"
+                    autocapitalize="sentences" enterkeyhint="done"></textarea>
         </div>
       </fieldset>
-
-      <div class="field">
-        <label for="memory">Anything else you remember? (optional)</label>
-        <textarea id="memory" name="memory" rows="4"
-                  autocapitalize="sentences" enterkeyhint="done"
-                  placeholder="Characters, a catchy song, or a strange plot..."></textarea>
-      </div>
 
       <button type="submit" class="submit">Send my suggestion</button>
     </form>
