@@ -1,0 +1,210 @@
+/* Tokens: every color and size lives here, so changing one changes the whole site. */
+:root {
+  --color-bg: #FFF8EC;
+  --color-panel: #F6E3C4;
+  --color-field: #FFFFFF;
+  --color-text: #1F1A33;
+  --color-muted: #4A4560;
+  --color-border: #6E6A7C;   /* 5.0:1 on the page, 5.2:1 on fields (needs 3:1) */
+  --color-link: #1D4ED8;
+  --color-focus: #1D4ED8;
+  --color-button: #B3261E;
+  --color-button-text: #FFFFFF;
+  --color-error: #A3201B;
+
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2.5rem;
+
+  --radius: 0.5rem;
+  --tap-size: 2.75rem;       /* 44px: the smallest comfortable thumb target */
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--color-link);
+}
+
+/* One focus ring for links, fields, and buttons. */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-m);
+  top: -10rem;
+  background: var(--color-field);
+  padding: var(--space-s) var(--space-m);
+}
+
+.skip-link:focus {
+  top: var(--space-m);
+}
+
+/* Header and footer */
+.site-header,
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-s);
+  padding: var(--space-m);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  border-bottom: none;
+  color: var(--color-muted);
+}
+
+.site-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Mobile first: one column (intro, form, panel). */
+.layout {
+  display: grid;
+  gap: var(--space-l);
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: var(--space-m);
+}
+
+.intro h1 {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+/* Form */
+.suggest-form {
+  display: grid;
+  gap: var(--space-l);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-xs);
+  margin: 0;
+}
+
+label,
+legend {
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  min-height: var(--tap-size);
+  padding: var(--space-s);
+  font: inherit;            /* 1rem text, so iPhones don't zoom in on focus */
+  color: var(--color-text);
+  background: var(--color-field);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+/* Radio group: big rows that are easy to hit with a thumb. */
+.choices {
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-s) var(--space-m) var(--space-m);
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  min-height: var(--tap-size);
+  font-weight: 400;
+}
+
+.choice input {
+  width: 1.25rem;
+  min-height: 1.25rem;
+  margin: 0;
+  accent-color: var(--color-button);
+}
+
+/* Errors: hidden until the person has interacted with the field. */
+.error {
+  display: none;
+  margin: 0;
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+input:user-invalid,
+textarea:user-invalid {
+  border-color: var(--color-error);
+}
+
+input:user-invalid ~ .error,
+textarea:user-invalid ~ .error,
+.choices:has(:user-invalid) .error {
+  display: block;
+}
+
+.submit {
+  min-height: var(--tap-size);
+  padding: var(--space-s) var(--space-l);
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-button-text);
+  background: var(--color-button);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Panel */
+.next-panel {
+  background: var(--color-panel);
+  padding: var(--space-m) var(--space-l);
+  border-radius: var(--radius);
+}
+
+.next-panel h2 {
+  margin-top: 0;
+}
+
+/* Wider screens: form and panel side by side. 48em is where the form column still has about 28rem of room. */
+@media (min-width: 48em) {
+  .layout {
+    grid-template-columns: 2fr 1fr;
+    padding: var(--space-xl) var(--space-l);
+  }
+
+  .intro {
+    grid-column: 1 / -1;
+  }
+
+  .next-panel {
+    align-self: start;
+  }
+
+  .submit {
+    justify-self: start;
+  }
+}
