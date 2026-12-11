@@ -26,41 +26,45 @@
       <div class="field">
         <label for="name">Your name (required)</label>
         <input type="text" id="name" name="name" required
-               autocomplete="name" autocapitalize="words" enterkeyhint="next">
-        <p class="error">Please enter your name.</p>
+               autocomplete="name" autocapitalize="words" enterkeyhint="next"
+               aria-describedby="name-error">
+        <p class="error" id="name-error">Please enter your name.</p>
       </div>
 
       <div class="field">
         <label for="email">Email (required)</label>
         <input type="email" id="email" name="email" required
-               autocomplete="email" enterkeyhint="next">
-        <p class="error">Please enter an email like name@example.com.</p>
+               autocomplete="email" enterkeyhint="next"
+               aria-describedby="email-error">
+        <p class="error" id="email-error">Please enter an email like name@example.com.</p>
       </div>
 
       <div class="field">
         <label for="title">Cartoon title (required)</label>
         <input type="text" id="title" name="title" required
-               autocomplete="off" autocapitalize="words" enterkeyhint="next">
-        <p class="error">Please enter the cartoon's title.</p>
+               autocomplete="off" autocapitalize="words" enterkeyhint="next"
+               aria-describedby="title-error">
+        <p class="error" id="title-error">Please enter the cartoon's title.</p>
       </div>
 
       <fieldset class="field choices">
         <legend>Decade it first aired (required)</legend>
-        <label class="choice" for="decade-1960s"><input type="radio" id="decade-1960s" name="decade" value="1960s" required> 1960s</label>
-        <label class="choice" for="decade-1970s"><input type="radio" id="decade-1970s" name="decade" value="1970s"> 1970s</label>
-        <label class="choice" for="decade-1980s"><input type="radio" id="decade-1980s" name="decade" value="1980s"> 1980s</label>
-        <label class="choice" for="decade-1990s"><input type="radio" id="decade-1990s" name="decade" value="1990s"> 1990s</label>
-        <label class="choice" for="decade-2000s"><input type="radio" id="decade-2000s" name="decade" value="2000s"> 2000s</label>
-        <label class="choice" for="decade-2010s"><input type="radio" id="decade-2010s" name="decade" value="2010s"> 2010s</label>
-        <p class="error">Please pick a decade.</p>
+        <label class="choice" for="decade-1960s"><input type="radio" id="decade-1960s" name="decade" value="1960s" required aria-describedby="decade-error"> 1960s</label>
+        <label class="choice" for="decade-1970s"><input type="radio" id="decade-1970s" name="decade" value="1970s" aria-describedby="decade-error"> 1970s</label>
+        <label class="choice" for="decade-1980s"><input type="radio" id="decade-1980s" name="decade" value="1980s" aria-describedby="decade-error"> 1980s</label>
+        <label class="choice" for="decade-1990s"><input type="radio" id="decade-1990s" name="decade" value="1990s" aria-describedby="decade-error"> 1990s</label>
+        <label class="choice" for="decade-2000s"><input type="radio" id="decade-2000s" name="decade" value="2000s" aria-describedby="decade-error"> 2000s</label>
+        <label class="choice" for="decade-2010s"><input type="radio" id="decade-2010s" name="decade" value="2010s" aria-describedby="decade-error"> 2010s</label>
+        <p class="error" id="decade-error">Please pick a decade.</p>
       </fieldset>
 
       <div class="field">
         <label for="year">Year it first aired (optional)</label>
         <input type="text" id="year" name="year"
                inputmode="numeric" pattern="(19|20)[0-9]{2}" maxlength="4"
-               autocomplete="off" enterkeyhint="next">
-        <p class="error">Please enter a four-digit year, like 1987.</p>
+               autocomplete="off" enterkeyhint="next"
+               aria-describedby="year-error">
+        <p class="error" id="year-error">Please enter a four-digit year, like 1987.</p>
       </div>
 
       <div class="field">
@@ -100,6 +104,13 @@
                  autocapitalize="sentences" enterkeyhint="done">
         </div>
       </fieldset>
+
+      <div class="field">
+        <label for="memory">Anything else you remember? (optional)</label>
+        <textarea id="memory" name="memory" rows="4"
+                  autocapitalize="sentences" enterkeyhint="done"
+                  placeholder="Characters, a catchy song, or a strange plot..."></textarea>
+      </div>
 
       <button type="submit" class="submit">Send my suggestion</button>
     </form>
