@@ -1,0 +1,141 @@
+/* Tokens: one custom property per decision, named by its job. */
+:root {
+  color-scheme: light dark;   /* checkboxes and scrollbars follow the mode too */
+
+  /* Color tokens (light mode) */
+  --color-bg: #FBF8F3;
+  --color-surface: #FFFFFF;
+  --color-text: #1E1B2E;
+  --color-muted: #575168;     /* ticked items: 7.5:1 on surface */
+  --color-accent: #6D28D9;
+  --color-focus: #6D28D9;
+  --color-border: #8A8499;    /* 3.6:1 on surface */
+
+  /* Spacing tokens */
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2.5rem;
+
+  /* Other sizes */
+  --border-width: 2px;
+  --focus-width: 3px;
+  --radius: 0.5rem;
+  --measure: 40rem;
+  --checkbox-size: 1.5rem;
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+/* Dark mode: only the color tokens change. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #12101C;
+    --color-surface: #1D1A2B;
+    --color-text: #ECE8F4;
+    --color-muted: #B9B3C9;   /* 8.4:1 on surface */
+    --color-accent: #C4B5FD;
+    --color-focus: #C4B5FD;
+    --color-border: #6E6880;  /* 3.2:1 on surface */
+  }
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* A visible ring in both modes, replacing the browser default. */
+:focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: var(--focus-width);
+}
+
+.site-header,
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-s);
+  padding: var(--space-m);
+}
+
+.site-footer {
+  color: var(--color-muted);
+}
+
+.site-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-m);
+}
+
+.intro {
+  margin-bottom: var(--space-xl);
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-m);
+}
+
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-m);
+  padding: var(--space-m);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.checklist input {
+  width: var(--checkbox-size);
+  height: var(--checkbox-size);
+  margin: var(--space-xs) 0 0;
+  accent-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.checklist label {
+  display: grid;
+  gap: var(--space-xs);
+  cursor: pointer;
+}
+
+.story-title {
+  font-weight: 700;
+}
+
+/* A ticked item looks done: line through, muted text, a "Done" mark, and a dashed border. */
+.checklist li:has(:checked) {
+  border-style: dashed;
+  color: var(--color-muted);
+}
+
+.checklist li:has(:checked) .story-title {
+  text-decoration: line-through;
+}
+
+.checklist li:has(:checked) .story-title::after {
+  content: " ✓ Done";
+  display: inline-block;   /* keeps the line-through off the Done mark */
+  margin-left: var(--space-s);
+  text-decoration: none;
+}
