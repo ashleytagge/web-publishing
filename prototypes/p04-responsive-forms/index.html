@@ -80,11 +80,26 @@
         </datalist>
       </div>
 
-      <div class="field">
-        <label for="why">Why it belongs in the archive (required)</label>
-        <textarea id="why" name="why" rows="5" required></textarea>
-        <p class="error">Please tell us a little about why it belongs here.</p>
-      </div>
+      <fieldset class="field choices">
+        <legend>Why it belongs in the archive (pick all that apply)</legend>
+        <label class="choice" for="why-theme-song"><input type="checkbox" id="why-theme-song" name="reason" value="theme-song"> The theme song still lives in my head</label>
+        <label class="choice" for="why-woke-up-early"><input type="checkbox" id="why-woke-up-early" name="reason" value="woke-up-early"> I woke up early on Saturdays just for it</label>
+        <label class="choice" for="why-cereal"><input type="checkbox" id="why-cereal" name="reason" value="cereal"> I watched it with a bowl of sugary cereal</label>
+        <label class="choice" for="why-siblings"><input type="checkbox" id="why-siblings" name="reason" value="siblings"> I watched it with my siblings or cousins</label>
+        <label class="choice" for="why-toys"><input type="checkbox" id="why-toys" name="reason" value="toys"> I had the toys, the lunchbox, or the pajamas</label>
+        <label class="choice" for="why-nobody-remembers"><input type="checkbox" id="why-nobody-remembers" name="reason" value="nobody-remembers"> Nobody believes me it was real</label>
+        <label class="choice" for="why-cant-find"><input type="checkbox" id="why-cant-find" name="reason" value="cant-find"> I can't find it streaming anywhere</label>
+        <label class="choice" for="why-too-weird"><input type="checkbox" id="why-too-weird" name="reason" value="too-weird"> It was weirder than anything on TV now</label>
+        <label class="choice" for="why-scared-me"><input type="checkbox" id="why-scared-me" name="reason" value="scared-me"> One episode scared me as a kid</label>
+        <label class="choice" for="why-taught-me"><input type="checkbox" id="why-taught-me" name="reason" value="taught-me"> It taught me something I still remember</label>
+        <label class="choice" for="why-cancelled"><input type="checkbox" id="why-cancelled" name="reason" value="cancelled"> It got cancelled way too soon</label>
+        <label class="choice" for="why-other"><input type="checkbox" id="why-other" name="reason" value="other"> Other</label>
+        <div class="other-text">
+          <label for="why-other-text">Tell us your reason</label>
+          <input type="text" id="why-other-text" name="reason-other"
+                 autocapitalize="sentences" enterkeyhint="done">
+        </div>
+      </fieldset>
 
       <button type="submit" class="submit">Send my suggestion</button>
     </form>

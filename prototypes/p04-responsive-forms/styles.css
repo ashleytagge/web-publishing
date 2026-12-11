@@ -147,6 +147,17 @@ textarea {
   accent-color: var(--color-button);
 }
 
+/* "Other" text box: hidden until the Other checkbox is ticked. No JavaScript, just :has(). */
+.other-text {
+  display: none;
+  gap: var(--space-xs);
+  padding-left: calc(1.25rem + var(--space-s));   /* lines up with the checkbox labels */
+}
+
+.choices:has(#why-other:checked) .other-text {
+  display: grid;
+}
+
 /* Errors: hidden until the person has interacted with the field. */
 .error {
   display: none;
