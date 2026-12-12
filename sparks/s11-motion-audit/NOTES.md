@@ -7,11 +7,10 @@ This page is going to be a signup page for elves in Santa's Village! The Holiday
 After looking at my css I think that the validator is going to catch the little image and how it has no alt text. That mistake is in the code. But I think that I will have to catch the responsive things like if it works with the zooming in checks. I'll also need to hand check the animated banner that slides in to see if I like the speed and look of it on the page. The validators can't check whether it looks appealing or not even if the motion is working in the code.
 
 ## What it used
-
-What it used: My prediction was right that the page had an image without useful alternative text. It also showed several problems I wanted to catch beyond the validator: removed focus outlines, infinite banner motion, clipped notice text, a fixed-width table, low-contrast small text, and a sign-up control that looked like a button but was not a link. I reviewed the HTML and CSS locally and checked keyboard access, zoom, 320px, motion preferences, contrast, and reading order. The W3C and Feedback Checks results will be confirmed after the live page is pushed.
+My prediction was right that the litle image on the page didn't have alt text.
 
 ## AI use
-I used Claude and GitHub Copilot to review the Spark. I gave Claude the assignment and asked it to explain the task and help build the Santa's Village theme. I gave GitHub Copilot the folder and a short plan: fix the seeded accessibility problems, move the CSS into a separate file, add the audit, and fill the NOTES without JavaScript.
+I used Copilot to review the Spark and create a plan to complete it. I told it to read my intent and prediciton and then execute the done list.
 
 ## Accepted / changed / rejected
 I kept the Santa's Village cleanup theme and the planned holiday events. I accepted the fixes that replaced the infinite bounce, invisible focus, missing table structure, clipped notice, fixed-width schedule, low-contrast small text, and unusable sign-up text. I rejected keeping the original inline CSS, so the page uses a separate stylesheet. I also rejected a JavaScript solution because CSS media queries and semantic HTML can handle the motion and layout.

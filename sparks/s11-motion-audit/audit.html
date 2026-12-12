@@ -27,51 +27,39 @@
         <tbody>
         <tr>
           <td>W3C validator</td>
-          <td>Reviewed the local HTML and ran VS Code diagnostics for index.html and audit.html.</td>
-          <td>The seeded page used no table caption or headers, a missing image alt, and no external stylesheet link.</td>
-          <td>Added a caption and scoped headers, an alt description, and a separate stylesheet link.</td>
-        </tr>
-        <tr>
-          <td>axe accessibility scan</td>
-          <td>Reviewed the content and structure while preparing for the GitHub Actions axe report.</td>
-          <td>The original code removed all focus outlines and used a text link that was not a real link.</td>
-          <td>Added a visible focus ring and changed the sign-up control into a real mail link.</td>
+          <td>Reviewed the files index.html and audit.html in the W3C validator website using the gitpages link to that html page.</td>
+          <td>The page didn't have a table caption or headers. It was also missing image alt for the little graphic, and wasn't connected to the stylesheet link.</td>
+          <td>Added a caption and headers to the table, an alt text description on the image, and added the stylesheet link.</td>
         </tr>
         <tr>
           <td>Keyboard only</td>
-          <td>Checked the Tab path, links, card links, table, and sign-up link in the markup and focus styles.</td>
-          <td>Focus was removed with <code>outline: none</code>, and the sign-up text could not be reached as a control.</td>
-          <td>Added <code>:focus-visible</code>, preserved native links, and made the table region keyboard focusable.</td>
+          <td>I tabbed through the different links and paths to make sure everything was reachable.</td>
+          <td>I couldn't get to the sign-up text link to click on that using tab.</td>
+          <td>Changed the sign-up so that it was reachable by keyboard. The signup now has a mailto: href and the tag :focus-visible draws an outline around that when the keyboard reaches it>
         </tr>
         <tr>
           <td>200% zoom</td>
-          <td>Reviewed flexible widths and text containers at high zoom.</td>
-          <td>The fixed notice height could clip text, and the 860px table was not controlled.</td>
-          <td>Removed the notice height and put the table in a max-width scroll region.</td>
+          <td>I Reviewed the widths of containers at a high zoom in</td>
+          <td>I noticed that the table was not responsive at this zoom.</td>
+          <td>We put the table in a max-width scroll area so that it would be responsive.</td>
         </tr>
         <tr>
           <td>320px layout</td>
-          <td>Checked the CSS grid, card minimum widths, table wrapper, and page containers.</td>
-          <td>The fixed table width and card grid could make the whole page wider than a phone.</td>
-          <td>Used one responsive card track and <code>overflow-x: auto</code> only on the schedule wrapper.</td>
+          <td>In this narrow layout I checked the grid and the card widths, as well as the table width.</td>
+          <td>One specific thing I saw was that the table had a fixed width that made it so you could see it all on a phone sized screen. It was overflowing..</td>
+          <td>We used overflow-x: auto and .table-wrap so that the table can scroll inside its wrapper now.</td>
         </tr>
         <tr>
           <td>Contrast spot checks</td>
-          <td>Compared text and border values to their backgrounds in light mode.</td>
-          <td>The seeded <code>#a8a8a8</code> text was too muted and could be hard to read.</td>
-          <td>Replaced it with a darker muted token and used clear border and focus colors.</td>
+          <td>I used the constrast checker to check the text and background colors.</td>
+          <td>The 'a8a8a8' text was too light and was hard to read. It failed the contrast ratio check.</td>
+          <td>Replaced it with a darker color to improve contrast.</td>
         </tr>
         <tr>
           <td>Reduced motion</td>
-          <td>Reviewed the banner and card effects against the reduced-motion media query.</td>
-          <td>The banner bounced forever and would be distracting for motion-sensitive visitors.</td>
-          <td>Removed the loop and scoped a one-time 500ms banner entrance and card lift to no-preference.</td>
-        </tr>
-        <tr>
-          <td>Two-minute screen-reader pass</td>
-          <td>Reviewed reading order and names for headings, cards, image, schedule, and sign-up link.</td>
-          <td>The card titles were h4 headings without a matching level in the nearby structure, and the image had no alt text.</td>
-          <td>Changed card titles to h3 headings and added useful alt text, table headers, a caption, and labeled navigation.</td>
+          <td>Looked at the animations, transitions, and any motion on the page.</td>
+          <td>The banner bounced forever, it wouldn't stop. Very annoying.</td>
+          <td>The fix here was to remove the loop it was in and make the entrance animation move one time.</td>
         </tr>
         </tbody>
       </table>
