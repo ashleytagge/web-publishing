@@ -14,7 +14,7 @@
   <main>
 
     <h1>Accessibility audit</h1>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" aria-label="Accessibility audit table" tabindex="0">
       <table>
         <caption>Audit of the Saturday cleanup page: each check, how I ran it, what I found, and the fix</caption>
         <thead>
@@ -28,9 +28,15 @@
         <tbody>
         <tr>
           <td>W3C validator</td>
-          <td>Reviewed the files index.html and audit.html in the W3C validator website using the gitpages link to that html page.</td>
-          <td>The page didn't have a table caption or headers.</td>
-          <td>Added a caption and headers to the table.</td>
+          <td>Reviewed index.html and audit.html with the W3C validator using the GitHub Pages links.</td>
+          <td>The schedule table had no caption.</td>
+          <td>Added a caption to the schedule table.</td>
+        </tr>
+        <tr>
+          <td>W3C validator</td>
+          <td>Reviewed index.html and audit.html with the W3C validator using the GitHub Pages links.</td>
+          <td>The schedule table had no column header cells.</td>
+          <td>Added column header cells with <code>scope="col"</code>.</td>
         </tr>
          <tr>
           <td>Axe</td>
@@ -42,7 +48,7 @@
           <td>Keyboard only</td>
           <td>I tabbed through the different links and paths to make sure everything was reachable.</td>
           <td>I couldn't get to the sign-up text link to click on that using tab.</td>
-          <td>Changed the sign-up so that it was reachable by keyboard. The signup now has a mailto: href and the tag :focus-visible draws an outline around that when the keyboard reaches it>
+          <td>Changed the sign-up so that it was reachable by keyboard. The signup now has a mailto: href and the tag :focus-visible draws an outline around that when the keyboard reaches it</td>
         </tr>
         <tr>
           <td>200% zoom</td>

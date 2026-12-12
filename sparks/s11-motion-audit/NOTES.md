@@ -7,7 +7,7 @@ This page is going to be a signup page for elves in Santa's Village, The Holiday
 After looking at my css I think that the validator is going to catch the little image and how it has no alt text. That mistake is in the code. But I think that I will have to catch the responsive things like if it works with the zooming in checks. I'll also need to hand check the animated banner that slides in to see if I like the speed and look of it on the page. The validators can't check whether it looks appealing or not even if the motion is working in the code.
 
 ## What it used
-Validator and axe: My prediction was right that the little image on the page didn't have alt text, I found those through the axe extension and the w3c also flagged those.
+Validator and axe: My prediction was right that the little image on the page didn't have alt text, I found those through the axe extension.
 
 Keyboard: There were links that I couldn't tab to with my keyboard. And even if I could have tabbed to them, the focus hover wasn't working, so I wouldn't have been able to tell.
 
