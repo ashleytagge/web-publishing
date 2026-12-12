@@ -4,8 +4,7 @@
   --blue-900: #1B3550;   /* main text, header background (12.6:1 on white) */
   --blue-700: #2F5577;   /* headings, nav links (7.8:1 on white) */
   --blue-500: #5B89B2;   /* the starting blue: borders and lines only, never text */
-  --blue-200: #C3D5E7;   /* figure blocks (8.4:1 with blue-900 text) */
-  --blue-100: #E3ECF4;   /* nav and every other section band */
+  --blue-100: #E3ECF4;   /* nav and figure backgrounds */
   --blue-50:  #F5F8FB;   /* page background */
   --white:    #FFFFFF;
 
@@ -96,33 +95,20 @@ main         { grid-area: main; }
 }
 
 /* ===== Main content ===== */
-/* main is full width so section backgrounds reach both edges.
-   --column is the width of the readable content inside it. */
 main {
-  --column: var(--measure);
-  --side: max(var(--space-m), (100% - var(--column)) / 2);  /* centers the column */
+  padding: var(--space-l) var(--space-m);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--measure);
+  justify-self: center;  /* centers the content column on wide screens */
   min-width: 0;          /* lets long words/images shrink inside the grid */
-  padding-bottom: var(--space-l);
 }
 
-.home main { --column: var(--wide); }
-
-main > h1,
-main > section {
-  padding-inline: var(--side);
-}
-
-main > h1 { margin: 0; padding-top: var(--space-l); }
-
-main > section { padding-block: var(--space-m); }
-
-/* Alternating full-width bands */
-main > section:nth-of-type(even) { background: var(--blue-100); }
-
-/* A figure sitting directly in main stays in the column */
-main > figure { margin-inline: var(--side); }
+/* Home page is wider so the cards have room */
+.home main { max-width: var(--wide); }
 
 @media (min-width: 48rem) {
+  main,
   .site-nav ul { padding-inline: var(--space-l); }
 }
 
@@ -156,15 +142,12 @@ img {
 
 figure {
   margin: var(--space-l) 0;
-  background: var(--blue-200);
+  background: var(--blue-100);
   padding: var(--space-m);
   border-radius: var(--radius);
 }
 
 figcaption { margin-top: var(--space-s); font-size: 0.8rem; }   /* credits stay quiet */
-
-/* Rust is too light on blue-200, so caption links use navy (still underlined) */
-figcaption a { color: var(--blue-900); }
 
 /* ===== Home: sources and preview cards (Grid) ===== */
 .sources,
@@ -220,13 +203,6 @@ figcaption a { color: var(--blue-900); }
 }
 
 .button:hover { background: var(--accent-dark); }
-
-/* Card buttons stretch to the tallest one in the row, text centered */
-.card .button {
-  align-self: stretch;
-  display: flex;
-  align-items: center;
-}
 
 .sources li { display: grid; gap: var(--space-s); }
 
