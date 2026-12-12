@@ -49,10 +49,10 @@ One thing that is likely to go wrong is the multimedia formatting on the example
 
 ## Milestones
 
-- [ ] 1. Intent brief (Mon Nov 23)
-- [ ] 2. The shell is live: five pages, shared nav, one CSS file, definition draft and two sources on the home page (Mon Nov 30)
-- [ ] 3. Examples drafted: overview, analysis draft with a specific, credited media, links (Wed Dec 2)
-- [ ] 4. Reflections drafted; audit run on every page, and fixes made (Mon Dec 7)
+- [x] 1. Intent brief (Mon Nov 23)
+- [x] 2. The shell is live: five pages, shared nav, one CSS file, definition draft and two sources on the home page (Mon Nov 30)
+- [x] 3. Examples drafted: overview, analysis draft with a specific, credited media, links (Wed Dec 2)
+- [x] 4. Reflections drafted; audit run on every page, and fixes made (Mon Dec 7)
 - [ ] 5. /check passes with both "done" lists; NOTES.md has every section (Wed Dec 9)
 
 

@@ -209,3 +209,13 @@ figcaption { margin-top: var(--space-s); font-size: 0.8rem; }   /* credits stay 
 /* Citations: long URLs wrap instead of making the page scroll sideways */
 .citation { overflow-wrap: anywhere; }
 .sources p { margin: 0; }
+
+/* Text only screen readers hear, e.g. "(opens in a new tab)" */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,16 +1,16 @@
-# NOTES — <assignment name>
+# NOTES — Final Project
 
 ## Intent
-What I built, for whom, and why (2–3 sentences).
+I built a 5 page site that summarizes what I have learned about the Digital Humanities during this class. It is meant for an audience who may wonder why I was interested in this class and what it has even been about, someone like my husband. It will provide my definition of Digital Humanities and then explore 3 real examples that either support or expand my definition. It will need to be backed in research and cite the sources that I use when writing the site's content. Images and media should likewise be included and cited.
 
 ## AI use
-Tool used. My key prompts or instructions.
+I used claude to complete this final project. Before beginning I explained the general scope, like how many pages it would have and what I would put on each page. My initial prompt was, "I'm going to give you some instructions and then I want you to take me in order of the steps to complete it." So, claude knew what the pages were going to basically contain. Then I wrote my entire intent.md document to really narrow in on what I wanted the content to be and what media and examples would be used. Then i gave claude my intent and the final project done list and asked it to create a plan to complete the project in order of the web pages (home, examples, reflection). Other than planning and having it create the site strucutre, I also used AI to revise the visual design of the pages. Claude helped me find a long list of examples that I could use to best cater to my audience. I checked a lot of them and asked for better examples on occasion. For example, "What is a super famous and well known example of how tech shapes people and people shape tech". I gave claude a starting color value (RGB(91, 137, 178)) and then had it create a monochromatic color scheme around that RGB value, I gave it freedom to choose an accent color. AI wrote the HTML and CSS and did the online checks such as the validator, axes, and contrast. I reviewed the HTML and CSS and did the keyboard checks such as the 320px, 200% zoom, and feedback checks.
 
 ## Accepted / changed / rejected
-What I kept from the agent, what I changed, and why.
+I accepted the plan it suggested for me to use to complete the project. I accepted the grid content structure it created on the 5 different pages because it looked clean with good spacing. I changed the nav bar from being vertical to horizontal at the top because that was the only element that did look crowded and I wanted to make it look better. I rejected a bunch of outlines it added to callout boxes because they looked ugly. I also changed the standard links that claude added to my pages from navigating directly there, to opening in a seperate tab because it is annoying when they don't and then you have to click the back arrow to see the site again. I accepted how claude implemented my multimedia and position on the example pages, but I changed how it implemented them on my home page. I changed those images so that they were all the same size and shape, with no border, so that they would align nicely when the cards are next to eachother. I accepted that claude used repeat(auto-fit, minmax(15rem, 1fr)) to make my cards responsive, so they move to one per row as the screensize shrinks because I think that is the best way to make that content responsive for mobile.
 
 ## Dig deeper
-One thing I looked up (MDN link) and what I learned.
+One thing I looked up was skip links because when I was doing my tab through checks on every page, there was a mysterious link at the top that wasn't attached to anything. It only appeared during tab through. (https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Keyboard#skip_links) I learned that skip links are super helpful for accessibility when using a keyboard to navigate because if there wasn't a skip link then a person would have to tab through every link in the header and nav bar before being able to reach the page content. That is really annoying to have to do on every page. So this lets you skip pass all of that and tab directly to the page content!
 
 ## Open questions
-What I still don't fully understand.
+Do screenreaders read or announce the skip link? Does it make a difference for them?
