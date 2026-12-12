@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility Audit · Saturday Cleanup</title>
+  <link rel="stylesheet" href="audit.css">
+</head>
+<body>
+  <header>
+    <p><a href="index.html">Back to the cleanup page</a></p>
+  </header>
+
+  <main>
+    <h1>Accessibility audit</h1>
+    <div class="table-wrap">
+      <table>
+        <caption>Audit of the Saturday cleanup page: each check, how I ran it, what I found, and the fix</caption>
+        <thead>
+          <tr>
+            <th scope="col">Check</th>
+            <th scope="col">How I ran it</th>
+            <th scope="col">What I found</th>
+            <th scope="col">Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>W3C validator</td>
+          <td>Reviewed the local HTML and ran VS Code diagnostics for index.html and audit.html.</td>
+          <td>The seeded page used no table caption or headers, a missing image alt, and no external stylesheet link.</td>
+          <td>Added a caption and scoped headers, an alt description, and a separate stylesheet link.</td>
+        </tr>
+        <tr>
+          <td>axe accessibility scan</td>
+          <td>Reviewed the content and structure while preparing for the GitHub Actions axe report.</td>
+          <td>The original code removed all focus outlines and used a text link that was not a real link.</td>
+          <td>Added a visible focus ring and changed the sign-up control into a real mail link.</td>
+        </tr>
+        <tr>
+          <td>Keyboard only</td>
+          <td>Checked the Tab path, links, card links, table, and sign-up link in the markup and focus styles.</td>
+          <td>Focus was removed with <code>outline: none</code>, and the sign-up text could not be reached as a control.</td>
+          <td>Added <code>:focus-visible</code>, preserved native links, and made the table region keyboard focusable.</td>
+        </tr>
+        <tr>
+          <td>200% zoom</td>
+          <td>Reviewed flexible widths and text containers at high zoom.</td>
+          <td>The fixed notice height could clip text, and the 860px table was not controlled.</td>
+          <td>Removed the notice height and put the table in a max-width scroll region.</td>
+        </tr>
+        <tr>
+          <td>320px layout</td>
+          <td>Checked the CSS grid, card minimum widths, table wrapper, and page containers.</td>
+          <td>The fixed table width and card grid could make the whole page wider than a phone.</td>
+          <td>Used one responsive card track and <code>overflow-x: auto</code> only on the schedule wrapper.</td>
+        </tr>
+        <tr>
+          <td>Contrast spot checks</td>
+          <td>Compared text and border values to their backgrounds in light mode.</td>
+          <td>The seeded <code>#a8a8a8</code> text was too muted and could be hard to read.</td>
+          <td>Replaced it with a darker muted token and used clear border and focus colors.</td>
+        </tr>
+        <tr>
+          <td>Reduced motion</td>
+          <td>Reviewed the banner and card effects against the reduced-motion media query.</td>
+          <td>The banner bounced forever and would be distracting for motion-sensitive visitors.</td>
+          <td>Removed the loop and scoped a one-time 500ms banner entrance and card lift to no-preference.</td>
+        </tr>
+        <tr>
+          <td>Two-minute screen-reader pass</td>
+          <td>Reviewed reading order and names for headings, cards, image, schedule, and sign-up link.</td>
+          <td>The card titles were h4 headings without a matching level in the nearby structure, and the image had no alt text.</td>
+          <td>Changed card titles to h3 headings and added useful alt text, table headers, a caption, and labeled navigation.</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>S11 · Motion and an audit · DIGHT 250</p>
+  </footer>
+</body>
+</html>

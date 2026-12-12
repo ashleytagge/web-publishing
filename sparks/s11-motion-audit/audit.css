@@ -1,0 +1,62 @@
+:root {
+  --color-bg: #FFFFFF;
+  --color-text: #1A1A1A;
+  --color-link: #1D4ED8;
+  --color-border: #6B6B6B;
+  --color-head: #EEF1F6;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+body {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: var(--space-m);
+}
+
+a {
+  color: var(--color-link);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+/* Lets a wide table scroll inside its box instead of pushing the page sideways at 320px. */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+caption {
+  text-align: left;
+  font-weight: 700;
+  padding-bottom: var(--space-s);
+}
+
+th,
+td {
+  border: 1px solid var(--color-border);
+  padding: var(--space-s);
+  text-align: left;
+  vertical-align: top;
+  min-width: 10rem;
+}
+
+th {
+  background: var(--color-head);
+}
+
+td {
+  height: 3rem;
+}
