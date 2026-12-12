@@ -177,3 +177,12 @@ figcaption { margin-top: var(--space-s); font-size: 0.9rem; }
 
 /* Home page is wider so the cards have room */
 .home main { max-width: 64rem; }
+
+/* Card images: all match the Shakespeare image's shape (1200 x 682).
+   object-fit crops the taller screenshots instead of stretching them. */
+.card img {
+  width: 100%;
+  aspect-ratio: 1200 / 682;
+  object-fit: cover;
+  object-position: top;   /* keep the top of each screenshot, where the titles are */
+}
