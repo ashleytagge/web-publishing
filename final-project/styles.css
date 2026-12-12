@@ -1,0 +1,179 @@
+/* ===== Tokens: set once, used everywhere ===== */
+:root {
+  /* Blue palette, all from rgb(91, 137, 178) with lightness/saturation changed */
+  --blue-900: #1B3550;   /* main text, header background (12.6:1 on white) */
+  --blue-700: #2F5577;   /* headings, nav links (7.8:1 on white) */
+  --blue-500: #5B89B2;   /* the starting blue: borders and lines only, never text */
+  --blue-100: #E3ECF4;   /* card and figure backgrounds */
+  --blue-50:  #F5F8FB;   /* page background */
+  --white:    #FFFFFF;
+
+  /* Accent: a warm rust so links and buttons stand out from the blues */
+  --accent: #A8431F;     /* 5.0:1 on blue-100, 6.0:1 on white */
+
+  /* Spacing */
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+
+  --radius: 0.5rem;
+  --measure: 42rem;      /* comfortable line length for reading */
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--blue-900);
+  background: var(--blue-50);
+}
+
+/* ===== Page layout with grid areas (mobile first: one column) ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
+  grid-template-rows: auto auto 1fr auto;
+}
+
+.site-header { grid-area: header; }
+.site-nav    { grid-area: nav; }
+main         { grid-area: main; }
+.site-footer { grid-area: footer; }
+
+/* Wider screens: nav moves to a sidebar beside the main content */
+@media (min-width: 48rem) {
+  body {
+    grid-template-areas:
+      "header header"
+      "nav    main"
+      "footer footer";
+    grid-template-columns: 14rem 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+}
+
+/* ===== Header and footer ===== */
+.site-header,
+.site-footer {
+  background: var(--blue-900);
+  color: var(--white);
+  padding: var(--space-m) var(--space-l);
+}
+
+.site-header p { margin: 0; font-weight: 700; font-size: 1.25rem; }
+
+.site-footer a { color: var(--white); }
+
+/* ===== Nav ===== */
+.site-nav {
+  background: var(--blue-100);
+  border-bottom: 3px solid var(--blue-500);
+  padding: var(--space-m);
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-m);
+}
+
+@media (min-width: 48rem) {
+  .site-nav { border-bottom: none; border-right: 3px solid var(--blue-500); }
+  .site-nav ul { flex-direction: column; }
+}
+
+.site-nav a {
+  color: var(--blue-700);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.25rem 0;
+}
+
+.site-nav a:hover { text-decoration: underline; }
+
+/* Current page: underline plus bold border, so it's not color alone */
+.site-nav a[aria-current="page"] {
+  color: var(--blue-900);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.3em;
+}
+
+/* ===== Main content ===== */
+main {
+  padding: var(--space-l) var(--space-m);
+  max-width: var(--measure);
+  min-width: 0;          /* lets long words/images shrink inside the grid */
+}
+
+@media (min-width: 48rem) {
+  main { padding: var(--space-l); }
+}
+
+h1, h2, h3 { color: var(--blue-700); line-height: 1.25; }
+h1 { color: var(--blue-900); }
+
+a { color: var(--accent); }
+
+/* Visible focus ring everywhere, for keyboard users */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-m);
+  top: -4rem;
+  background: var(--white);
+  color: var(--accent);
+  padding: var(--space-s) var(--space-m);
+}
+.skip-link:focus { top: var(--space-m); }
+
+/* ===== Images and figures (multimedia) ===== */
+img {
+  max-width: 100%;
+  height: auto;          /* with width/height in the HTML, no jump while loading */
+  display: block;
+}
+
+figure {
+  margin: var(--space-l) 0;
+  background: var(--blue-100);
+  border-left: 4px solid var(--blue-500);
+  padding: var(--space-m);
+  border-radius: var(--radius);
+}
+
+figcaption { margin-top: var(--space-s); font-size: 0.9rem; }
+
+/* ===== Home: sources and preview cards (Grid) ===== */
+.sources,
+.cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-m);
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.sources li,
+.card {
+  background: var(--white);
+  border: 2px solid var(--blue-500);
+  border-radius: var(--radius);
+  padding: var(--space-m);
+}
+
+.card figure { margin: 0 0 var(--space-m); padding: var(--space-s); }
+.card h3 { margin-top: 0; }
+
+/* Home page is wider so the cards have room */
+.home main { max-width: 64rem; }
