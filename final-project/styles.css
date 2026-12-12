@@ -3,7 +3,7 @@
   /* Blue palette, all from rgb(91, 137, 178) with lightness/saturation changed */
   --blue-900: #1B3550;   /* main text, header background (12.6:1 on white) */
   --blue-700: #2F5577;   /* headings, nav links (7.8:1 on white) */
-  --blue-500: #5B89B2;   /* the starting blue: borders and lines only, never text */
+  --blue-500: #557FA7;   /* darker border blue for at least 3:1 on light surfaces */
   --blue-100: #E3ECF4;   /* nav and figure backgrounds */
   --blue-50:  #F5F8FB;   /* page background */
   --white:    #FFFFFF;
