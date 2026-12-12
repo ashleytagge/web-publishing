@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Accessibility Audit · Saturday Cleanup</title>
-  <link rel="stylesheet" href="audit.css">
+          <td>Changed the sign-up so that it was reachable by keyboard. The signup now has a mailto: href and the tag :focus-visible draws an outline around that when the keyboard reaches it.</td>
 </head>
 <body>
   <header>
@@ -12,6 +12,7 @@
   </header>
 
   <main>
+
     <h1>Accessibility audit</h1>
     <div class="table-wrap">
       <table>
@@ -60,6 +61,12 @@
           <td>Looked at the animations, transitions, and any motion on the page.</td>
           <td>The banner bounced forever, it wouldn't stop. Very annoying.</td>
           <td>The fix here was to remove the loop it was in and make the entrance animation move one time.</td>
+        </tr>
+        <tr>
+          <td>Screen reader</td>
+          <td>Perfomed the two minutes screenreader test.</td>
+          <td>I found that the table was not labeled right for a screenreader. I felt like I was missing context.</td>
+          <td>The solution was to simply add a caption to the table.</td>
         </tr>
         </tbody>
       </table>

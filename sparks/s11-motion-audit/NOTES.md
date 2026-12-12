@@ -7,7 +7,17 @@ This page is going to be a signup page for elves in Santa's Village! The Holiday
 After looking at my css I think that the validator is going to catch the little image and how it has no alt text. That mistake is in the code. But I think that I will have to catch the responsive things like if it works with the zooming in checks. I'll also need to hand check the animated banner that slides in to see if I like the speed and look of it on the page. The validators can't check whether it looks appealing or not even if the motion is working in the code.
 
 ## What it used
-My prediction was right that the litle image on the page didn't have alt text. I also was right that I need to look at the motion becuase the banner kept bouncing forever and that's an error. The zoom in checks revealed more than I expected them too. There were unresponsive tables and then also links that i couldn't tab to with my keyboard. And even if I could have tabbed to them the focus hover wasn't working so I wouldn't have been able to tell. The constrast check caught some light text that fell beneath the required ratio, which surprised me because that seemed like such a simple error that I wasn't expecting it to be one of them. But when I checked it, it surely failed.
+Validator and axe: My prediction was right that the little image on the page didn't have alt text.
+
+Keyboard: There were links that I couldn't tab to with my keyboard. And even if I could have tabbed to them, the focus hover wasn't working, so I wouldn't have been able to tell.
+
+320px and 200% zoom: The zoom-in checks revealed more than I expected them to. There were unresponsive tables.
+
+Contrast: The contrast check caught some light text that fell beneath the required ratio, which surprised me because that seemed like such a simple error that I wasn't expecting it to be one of them. But when I checked it, it surely failed.
+
+Reduced motion: I was also right that I needed to look at the motion, because the banner kept bouncing forever and that's an error.
+
+Screen reader: The screen reader test was interesting, and its honestly hard to figure out how to use one so I understand why we want to make it as simple as possible for people who need to use one. Something I heard in this test was that the image didn't have alt text, it didn't read my anything about the image so I assume it was decorative. Also it didn't tell me the name or subject of the table before diving into it, a header would have been helpful.
 
 ## AI use
 I used Copilot to review the Spark and create a plan to complete it. I told it to read my intent for the page and prediciton of a few of the checks and then had it execute the done list.
