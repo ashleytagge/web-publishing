@@ -10,6 +10,7 @@
 
   /* Accent: a warm rust so links and buttons stand out from the blues */
   --accent: #A8431F;     /* 5.0:1 on blue-100, 6.0:1 on white */
+  --accent-dark: #85341A; /* button hover, 8.1:1 with white text */
 
   /* Spacing */
   --space-s: 0.5rem;
@@ -43,18 +44,6 @@ body {
 main         { grid-area: main; }
 .site-footer { grid-area: footer; }
 
-/* Wider screens: nav moves to a sidebar beside the main content */
-@media (min-width: 48rem) {
-  body {
-    grid-template-areas:
-      "header header"
-      "nav    main"
-      "footer footer";
-    grid-template-columns: 14rem 1fr;
-    grid-template-rows: auto 1fr auto;
-  }
-}
-
 /* ===== Header and footer ===== */
 .site-header,
 .site-footer {
@@ -71,7 +60,7 @@ main         { grid-area: main; }
 .site-nav {
   background: var(--blue-100);
   border-bottom: 3px solid var(--blue-500);
-  padding: var(--space-m);
+  padding: var(--space-m) 0;
 }
 
 .site-nav ul {
@@ -80,12 +69,11 @@ main         { grid-area: main; }
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-s) var(--space-m);
-}
-
-@media (min-width: 48rem) {
-  .site-nav { border-bottom: none; border-right: 3px solid var(--blue-500); }
-  .site-nav ul { flex-direction: column; }
+  gap: var(--space-s) var(--space-l);
+  max-width: 64rem;
+  box-sizing: border-box;
+  padding: 0 var(--space-m);   /* same side padding as main */
+  margin: 0 auto;        /* lines the nav up with the page content */
 }
 
 .site-nav a {
@@ -108,12 +96,16 @@ main         { grid-area: main; }
 /* ===== Main content ===== */
 main {
   padding: var(--space-l) var(--space-m);
+  box-sizing: border-box;
+  width: 100%;
   max-width: var(--measure);
+  justify-self: center;  /* centers the content column on wide screens */
   min-width: 0;          /* lets long words/images shrink inside the grid */
 }
 
 @media (min-width: 48rem) {
-  main { padding: var(--space-l); }
+  main,
+  .site-nav ul { padding-inline: var(--space-l); }
 }
 
 h1, h2, h3 { color: var(--blue-700); line-height: 1.25; }
@@ -147,12 +139,11 @@ img {
 figure {
   margin: var(--space-l) 0;
   background: var(--blue-100);
-  border-left: 4px solid var(--blue-500);
   padding: var(--space-m);
   border-radius: var(--radius);
 }
 
-figcaption { margin-top: var(--space-s); font-size: 0.9rem; }
+figcaption { margin-top: var(--space-s); font-size: 0.8rem; }   /* credits stay quiet */
 
 /* ===== Home: sources and preview cards (Grid) ===== */
 .sources,
@@ -172,8 +163,18 @@ figcaption { margin-top: var(--space-s); font-size: 0.9rem; }
   padding: var(--space-m);
 }
 
-.card figure { margin: 0 0 var(--space-m); padding: var(--space-s); }
-.card h3 { margin-top: 0; }
+/* Each card spans 4 rows of the .cards grid (image, heading, summary, button).
+   subgrid makes all cards share those rows, so their parts line up. */
+.card {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: var(--space-s);
+}
+
+.card figure { margin: 0; padding: 0; background: none; }
+.card h3,
+.card p { margin: 0; }
 
 /* Home page is wider so the cards have room */
 .home main { max-width: 64rem; }
@@ -186,3 +187,24 @@ figcaption { margin-top: var(--space-s); font-size: 0.9rem; }
   object-fit: cover;
   object-position: top;   /* keep the top of each screenshot, where the titles are */
 }
+
+/* ===== Buttons: source links and card links on the home page ===== */
+.button {
+  display: inline-block;
+  justify-self: start;   /* button stays its own width inside the card */
+  align-self: end;       /* sits at the bottom of its row */
+  background: var(--accent);
+  color: var(--white);   /* 6.0:1 on the accent */
+  font-weight: 600;
+  text-decoration: none;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius);
+}
+
+.button:hover { background: var(--accent-dark); }
+
+.sources li { display: grid; gap: var(--space-s); }
+
+/* Citations: long URLs wrap instead of making the page scroll sideways */
+.citation { overflow-wrap: anywhere; }
+.sources p { margin: 0; }
