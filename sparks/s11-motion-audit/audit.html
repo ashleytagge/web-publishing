@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Accessibility Audit · Saturday Cleanup</title>
-          <td>Changed the sign-up so that it was reachable by keyboard. The signup now has a mailto: href and the tag :focus-visible draws an outline around that when the keyboard reaches it.</td>
+  <link rel="stylesheet" href="audit.css">
 </head>
 <body>
   <header>
@@ -29,8 +29,14 @@
         <tr>
           <td>W3C validator</td>
           <td>Reviewed the files index.html and audit.html in the W3C validator website using the gitpages link to that html page.</td>
-          <td>The page didn't have a table caption or headers. It was also missing image alt for the little graphic, and wasn't connected to the stylesheet link.</td>
-          <td>Added a caption and headers to the table, an alt text description on the image, and added the stylesheet link.</td>
+          <td>The page didn't have a table caption or headers.</td>
+          <td>Added a caption and headers to the table.</td>
+        </tr>
+         <tr>
+          <td>Axe</td>
+          <td>Scanned my page with the axe extension.</td>
+          <td>Found the missing image alt text.</td>
+          <td>Added alt text to the image.</td>
         </tr>
         <tr>
           <td>Keyboard only</td>
