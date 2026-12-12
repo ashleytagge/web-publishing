@@ -7,16 +7,16 @@ This page is going to be a signup page for elves in Santa's Village! The Holiday
 After looking at my css I think that the validator is going to catch the little image and how it has no alt text. That mistake is in the code. But I think that I will have to catch the responsive things like if it works with the zooming in checks. I'll also need to hand check the animated banner that slides in to see if I like the speed and look of it on the page. The validators can't check whether it looks appealing or not even if the motion is working in the code.
 
 ## What it used
-My prediction was right that the litle image on the page didn't have alt text.
+My prediction was right that the litle image on the page didn't have alt text. I also was right that I need to look at the motion becuase the banner kept bouncing forever and that's an error. The zoom in checks revealed more than I expected them too. There were unresponsive tables and then also links that i couldn't tab to with my keyboard. And even if I could have tabbed to them the focus hover wasn't working so I wouldn't have been able to tell. The constrast check caught some light text that fell beneath the required ratio, which surprised me because that seemed like such a simple error that I wasn't expecting it to be one of them. But when I checked it, it surely failed.
 
 ## AI use
-I used Copilot to review the Spark and create a plan to complete it. I told it to read my intent and prediciton and then execute the done list.
+I used Copilot to review the Spark and create a plan to complete it. I told it to read my intent for the page and prediciton of a few of the checks and then had it execute the done list.
 
 ## Accepted / changed / rejected
-I kept the Santa's Village cleanup theme and the planned holiday events. I accepted the fixes that replaced the infinite bounce, invisible focus, missing table structure, clipped notice, fixed-width schedule, low-contrast small text, and unusable sign-up text. I rejected keeping the original inline CSS, so the page uses a separate stylesheet. I also rejected a JavaScript solution because CSS media queries and semantic HTML can handle the motion and layout.
+I changed a basic theme to a Santa's Village story line hahhaha. Gotta keep it interesting this close to Christmas while school is still going. I accepeted the plan to do the assignment but that was really it, the majority of this assingment was me checker the starter page that was provided, finding errors, reporting them and suggesting fixes. So I guess I also accepted the fixes to the page after I identified issues and proposes solutions.
 
 ## Dig deeper
-I looked up prefers-reduced-motion (https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion). It's a media query that checks whether someone has asked their computer to cut down on motion, for example because animation makes them dizzy or sick. If motion only goes inside `@media (prefers-reduced-motion: no-preference)`, people who asked for less motion never see it.
+I looked up prefers-reduced-motion (https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) and I learned that it actually checks if someone has their computer cut down on motion, animations, and transitions. Pretty cool feature. When wemake motion and put it inside of `@media (prefers-reduced-motion: no-preference)`, then the users that prefer no motion don't see that motion we made.
 
 ## Open questions
-I am still checking which screen readers announce the table scroll region most clearly. I would also like to compare the reduced-motion result on two different devices to see whether the calm version feels consistent.
+This is a little bit random but related because of screenreader checks, but I'm wondering if there are accessibility people that can be called to help navigate unaccessible websites? I know byu has accessibility teams that can be your eyes or ears in online content through canvas and I'm just curious if that exists out in the public anywhere? or if a website isn't accessible are there no other resources?
